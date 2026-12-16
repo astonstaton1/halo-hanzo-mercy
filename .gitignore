@@ -1,0 +1,8 @@
+/engine/
+/mod-runtime/
+/saves/
+*.map
+*.iso
+*.log
+*.zip
+__pycache__/
